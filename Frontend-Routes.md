@@ -11,12 +11,12 @@ This page displays the ten most recent questions, answers, and upvotes, as well 
 > * `POST /questions`
 > * `DELETE /questions/:id`
 
-## `/questions`
+## `/spots`
 This page displays a form with which a logged in user can draft a new Question, as well as a navigation bar with login/signup or logout buttons
 > * `GET /questions`
 > * `POST /questions`
 
-## `/questions/:id`
+## `/spots/:id`
 This page displays individual questions with associated comments, as well as a navigation bar with our logout button. If the logged in user owns the questions, this page also displays an update and delete button. Logged in users can post comments to questions. The logged in owners of those comments can update or delete them.
 > * `GET /questions/:id`
 > * `POST /questions/:id/comments`
