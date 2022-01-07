@@ -1,1 +1,15 @@
-tables go here 
+# `users`
+
+# `spots`
+
+# `bookings`
+
+# `images`
+
+
+# `amenities`
+
+
+# `reviews`
+
+
